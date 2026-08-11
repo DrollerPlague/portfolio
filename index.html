@@ -1,110 +1,48 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="en">
 <head>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portafolio Profesional – Bruno Cortes</title>
-  <style>
-    body {
-      font-family: 'Roboto', sans-serif;
-      margin: 0;
-      background: #f5f5f5;
-      color: #222;
-    }
-    header {
-      background: #111;
-      color: #fff;
-      padding: 60px 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 48px;
-      letter-spacing: 2px;
-      font-family: 'Orbitron', sans-serif;
-    }
-    header p {
-      font-size: 18px;
-      margin-top: 10px;
-    }
-    .section {
-      max-width: 1000px;
-      margin: 60px auto;
-      padding: 0 20px;
-    }
-    .section h2 {
-      font-size: 32px;
-      margin-bottom: 20px;
-      border-left: 6px solid #111;
-      padding-left: 10px;
-    }
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-    }
-    .project-card {
-      background: #fff;
-      border-radius: 12px;
-      padding: 20px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-      transition: transform 0.2s;
-    }
-    .project-card:hover {
-      transform: translateY(-5px);
-    }
-    footer {
-      text-align: center;
-      padding: 30px;
-      margin-top: 40px;
-      background: #111;
-      color: #fff;
-    }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bruno Cortes — Video Editor / Filmmaker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--fg:#f2f0eb;--muted:#9b9b9b;--line:#292929;--accent:#d8ff3e;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:Roboto,Arial,sans-serif;font-weight:300}a{color:inherit;text-decoration:none}.wrap{max-width:var(--max);margin:auto;padding:0 32px}.nav{height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:5}.brand{font:600 15px Orbitron;letter-spacing:.08em}.navlinks{display:flex;gap:28px;font-size:12px;text-transform:uppercase;letter-spacing:.15em;color:#bbb}.navlinks a:hover{color:var(--fg)}
+.hero{padding:92px 0 70px}.eyebrow{font:500 11px Orbitron;letter-spacing:.2em;color:var(--accent);margin-bottom:22px}.hero h1{font:600 clamp(58px,10vw,132px);line-height:.88;letter-spacing:-.07em;margin:0 0 34px;font-family:Orbitron}.hero h1 span{display:block;color:#777}.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:40px}.intro{max-width:570px;font-size:18px;line-height:1.55;color:#c7c7c7}.scroll{font:500 10px Orbitron;letter-spacing:.18em;color:#888}
+.reel{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0 24px}.reel-top{display:flex;justify-content:space-between;margin-bottom:14px;font:500 11px Orbitron;letter-spacing:.15em}.reel-frame{aspect-ratio:16/7;background:linear-gradient(110deg,#181818,#2b2b2b 48%,#101010);position:relative;overflow:hidden}.reel-frame:before{content:"SHOWREEL 2026";position:absolute;inset:0;display:grid;place-items:center;font:600 clamp(30px,7vw,90px) Orbitron;letter-spacing:.04em;color:#d9d9d9;opacity:.9}.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:66px;height:66px;border:1px solid #aaa;border-radius:50%;display:grid;place-items:center;background:#0b0b0bcc}.play:after{content:"";margin-left:4px;border-left:11px solid var(--fg);border-top:7px solid transparent;border-bottom:7px solid transparent}
+.section{padding:105px 0}.section-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:30px}.section-title{font:600 25px Orbitron;letter-spacing:.05em}.section-num{font:500 10px Orbitron;color:#777;letter-spacing:.16em}.projects{display:grid;grid-template-columns:1.4fr .9fr;gap:22px}.card{border:1px solid var(--line);background:#0d0d0d;overflow:hidden;transition:.3s transform,.3s border-color}.card:hover{transform:translateY(-5px);border-color:#666}.visual{position:relative;background:#171717;aspect-ratio:16/10;overflow:hidden}.card:first-child .visual{aspect-ratio:16/9}.visual:before{position:absolute;inset:0;display:grid;place-items:center;font:600 36px Orbitron;color:#eee;opacity:.9}.v1:before{content:"7 LAMENTOS"}.v2:before{content:"TIKTOK"}.v3:before{content:"YOUTUBE"}.v1{background:radial-gradient(circle at 70% 35%,#4a4038,#1b1a19 42%,#090909)}.v2{background:linear-gradient(135deg,#202020,#0b0b0b)}.v3{background:linear-gradient(120deg,#121212,#353535,#0d0d0d)}.meta{padding:22px}.tag{font:500 10px Orbitron;color:var(--accent);letter-spacing:.16em}.card h3{font:500 24px Orbitron;margin:9px 0 10px}.card p{color:#999;line-height:1.6;font-size:14px;margin:0}.cards-right{display:grid;gap:22px}
+.about{display:grid;grid-template-columns:.7fr 1.3fr;gap:80px}.about h2{font:600 clamp(32px,5vw,62px) Orbitron;line-height:.95;margin:0}.about p{font-size:18px;line-height:1.75;color:#bbb;margin:0 0 20px}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:34px}.fact{border-top:1px solid var(--line);padding-top:12px;font:500 10px Orbitron;letter-spacing:.1em;color:#888}.contact{padding:110px 0 70px;border-top:1px solid var(--line)}.contact h2{font:600 clamp(45px,8vw,100px) Orbitron;line-height:.9;margin:0 0 30px;letter-spacing:-.05em}.email{font-size:clamp(20px,3vw,34px);border-bottom:1px solid #777;display:inline-block;padding-bottom:8px}.socials{display:flex;gap:24px;margin-top:40px;font:500 11px Orbitron;letter-spacing:.15em;color:#aaa}.socials a:hover{color:var(--accent)}footer{border-top:1px solid var(--line);padding:24px 0 35px;color:#666;font-size:11px;display:flex;justify-content:space-between}
+@media(max-width:760px){.wrap{padding:0 20px}.navlinks{gap:13px;font-size:9px}.hero{padding-top:65px}.hero-bottom{display:block}.scroll{margin-top:25px}.projects,.about{grid-template-columns:1fr}.cards-right{grid-template-columns:1fr}.about{gap:40px}.facts{grid-template-columns:1fr}.section{padding:75px 0}.contact{padding-top:80px}.email{font-size:18px}.socials{flex-wrap:wrap}}
+</style>
+<style id="reel-thumbnail-styles">
+.reel-link{cursor:pointer}
+.reel-link img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease,filter .45s ease}
+.reel-overlay{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.22);transition:background .3s ease}
+.reel-link:hover img{transform:scale(1.025);filter:brightness(.72)}
+.reel-link:hover .reel-overlay{background:rgba(0,0,0,.08)}
+.reel-link .play{width:72px;height:72px;border:1px solid rgba(255,255,255,.85);border-radius:50%;display:grid;place-items:center;position:relative;background:rgba(0,0,0,.18);backdrop-filter:blur(3px)}
+.reel-link .play:after{content:"";margin-left:5px;border-left:12px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
+</style>
+
 </head>
 <body>
-  <header>
-    <h1>Bruno Cortes</h1>
-    <p>Video Editor / Movie Reviewer </p>
-  </header>
-
-  <section class="section" id="about">
-    <div style="display:flex; gap:20px; align-items:flex-start; flex-wrap:wrap;">
-      <img src="data:image/jpeg;base64,anSs0ZTrXLnMNsxVs/fFN1A6xf8KhYfMHtjaMjZn4VvcP4mQm5df+BjNupVAq8Ft...4hjLjTLVHp9Hi6G1IKmoiVLcQo/vdjbe19sbRFJuBqsU+Owbqjkdmb1A1X/2Q==" alt="" style="width:260px; border-radius:12px; flex-shrink:0;">
-      <div>
-        <h2>About me</h2>
-        <p>
-      I’m a native English–Spanish storyteller with a degree in Cinematography and a passion for shaping narratives on and off the screen. Since 2021, I’ve crafted dynamic edits for social media, blending technical precision with a love for visual rhythm. My true calling lies in film and TV criticism—where analysis, artistry, and perspective meet. Every project I take on is guided by the same goal: to understand stories deeply and help others see them in a new light.
-    </p>
-  </section>
-
-  <section class="section" id="projects">
-    <h2>Projects</h2>
-    <div class="projects">
-      <div class="project-card">
-        <h3><a href="https://drive.google.com/file/d/1K-lqrPrdU0L7cnauJpV6TTKpLvYwqNMb/view?usp=drivesdk" target="_blank" style="text-decoration:none; color:inherit;">"7 Lamentos" shortfilm</a></h3>
-        <p>.This short film served as my thesis project, where I took on several key creative and technical responsibilities. I oversaw the making-of, capturing the production process and shaping its behind-the-scenes narrative. I also worked as an assistant cinematographer, supporting the visual design and execution of each scene. In addition, I handled the score development and coordination, including the hiring of musical artists to bring the film’s emotional tone to life.
-This project allowed me to explore multiple aspects of filmmaking and strengthened my ability to collaborate, adapt, and contribute to a unified artistic vision.</p>
-      </div>
-      <div class="project-card">
-        <h3><a href="https://www.tiktok.com/@drollerplague117?is_from_webapp=1&sender_device=pc" target="_blank" style="text-decoration:none; color:inherit;">Tiktok Editor</a></h3>
-        <p>For this ongoing project, I create fast-paced TikTok edits centered on pop culture moments, trends. These videos serve as a dynamic space for me to practice, refine, and experiment with new editing techniques—timing, rhythm, motion graphics, and storytelling in short form. Each edit is a chance to push my creativity, explore new visual styles, and stay connected to the evolving language of digital media..</p>
-      </div>
-      <div class="project-card">
-        <h3><a href="https://www.youtube.com/@drollerplague5405" target="_blank" style="text-decoration:none; color:inherit;">YouTube Editor</a></h3>
-        <p>On YouTube, I produce pop-culture–focused edits and video content that operate on a broader, more structured level than short-form platforms. Working with longer runtimes allows me to deepen storytelling, refine pacing, and explore more complex visual and narrative techniques. This project has become a key space for developing my editorial voice, pushing my creativity, and mastering the demands of long-form digital content.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="contact">
-    <h2>Contact</h2>
-    <p> Mail: brunohdzcortes@gmail.com. TikTok: @drollerplague117 YouTube: DrollerPlague .</p>
-  </section>
-
-  <footer>
-    <p>© 2025 Bruno Cortes aka DrollerPlague - All rights reserved.</p>
-  </footer>
-</body>
-</html>
+<div class="wrap">
+<nav class="nav"><a class="brand" href="#top">BC / DP</a><div class="navlinks"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<main id="top">
+<section class="hero"><div class="eyebrow">VIDEO EDITOR · FILMMAKER · FILM CRITIC</div><h1>BRUNO<span>CORTES</span></h1><div class="hero-bottom"><p class="intro">Bilingual visual storyteller with a degree in Cinematography, focused on editing, visual rhythm and the language of film & television.</p><div class="scroll">SCROLL TO EXPLORE ↓</div></div></section>
+<section class="reel"><div class="reel-top"><span>01 / SHOWREEL</span><span>2026</span></div><div class="reel-frame reel-link" role="link" tabindex="0"
+     aria-label="Play Bruno Cortes Showreel 2026"
+     onclick="window.open('https://www.youtube.com/watch?v=zaVe9e-P5V4','_blank')"
+     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('https://www.youtube.com/watch?v=zaVe9e-P5V4','_blank')}">
+  <img src="https://img.youtube.com/vi/zaVe9e-P5V4/maxresdefault.jpg"
+       alt="Bruno Cortes — Showreel 2026">
+  <div class="reel-overlay">
+    <div class="play" aria-hidden="true"></div>
+  </div>
+</div></section>
+<section class="section" id="work"><div class="section-head">
+<div class="section-title">SELECTED WORK</div><div class="section-num">02 / 03</div></div><div class="projects"><article class="card"><a href="https://drive.google.com/" target="_blank"><div class="visual v1"></div><div class="meta"><div class="tag">SHORT FILM · CINEMATOGRAPHY</div><h3>7 LAMENTOS</h3><p>Thesis short film. Assistant cinematographer, making-of, score development and music coordination.</p></div></a></article><div class="cards-right"><article class="card"><a href="https://www.tiktok.com/@drollerplague117" target="_blank"><div class="visual v2"></div><div class="meta"><div class="tag">SHORT-FORM EDITING</div><h3>TIKTOK</h3><p>Fast-paced pop-culture edits exploring timing, rhythm, motion and storytelling.</p></div></a></article><article class="card"><a href="https://www.youtube.com/@drollerplague5405" target="_blank"><div class="visual v3"></div><div class="meta"><div class="tag">LONG-FORM EDITING</div><h3>YOUTUBE</h3><p>Pop-culture focused video editing with longer-form pacing and more structured visual storytelling.</p></div></a></article></div></div></section>
+<section class="section" id="about"><div class="about"><h2>ABOUT<br>THE<br>EDITOR.</h2><div><p>I’m a native English–Spanish storyteller with a degree in Cinematography and experience creating social media edits since 2021.</p><p>I’m interested in the space where editing, filmmaking and criticism meet: shaping rhythm, understanding stories and finding the visual choices that make an idea connect.</p><div class="facts"><div class="fact">ENGLISH / SPANISH</div><div class="fact">CINEMATOGRAPHY</div><div class="fact">EDITING SINCE 2021</div></div></div></div></section>
+<section class="contact" id="contact"><div class="eyebrow">04 / CONTACT</div><h2>LET'S MAKE<br>SOMETHING.</h2><a class="email" href="mailto:brunohdzcortes@gmail.com">brunohdzcortes@gmail.com</a><div class="socials"><a href="https://www.tiktok.com/@drollerplague117" target="_blank">TIKTOK ↗</a><a href="https://www.youtube.com/@drollerplague5405" target="_blank">YOUTUBE ↗</a></div></section>
+<footer><span>© 2026 BRUNO CORTES</span><span>AKA DROLLERPLAGUE</span></footer>
+</main></div></body></html>
